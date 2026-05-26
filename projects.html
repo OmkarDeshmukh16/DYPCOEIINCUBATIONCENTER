@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Clients | DYPCOEI Incubation Centre</title>
+  <meta name="description" content="Explore our client portfolio of websites and digital solutions built by DYPCOEI Incubation Centre.">
+  <meta name="theme-color" content="#0a0a1a">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.jfif">
+  <script language="JavaScript">
+    document.onkeypress = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    document.onmousedown = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    document.onkeydown = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    var isNS = (navigator.appName == "Netscape") ? 1 : 0;
+
+    if (navigator.appName == "Netscape") document.captureEvents(Event.MOUSEDOWN || Event.MOUSEUP);
+
+    function mischandler() {
+        return false;
+    }
+
+    function mousehandler(e) {
+        var myevent = (isNS) ? e : event;
+        var eventbutton = (isNS) ? myevent.which : myevent.button;
+        if ((eventbutton == 2) || (eventbutton == 3)) return false;
+    }
+    document.oncontextmenu = mischandler;
+    document.onmousedown = mousehandler;
+  </script>
+</head>
+<body>
+  <div class="loader"><div class="loader-spinner"></div></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="top-header">
+    <div class="container">
+      <a href="#"><img src="images/college-logo.png" alt="DYPCOEI Logo" class="header-logo"></a>
+      <div class="header-center">
+        <h1 class="header-title">DYPCOEI INCUBATION CENTRE</h1>
+        <p class="header-tagline">Dr. D.Y. Patil College of Engineering &amp; Innovation</p>
+      </div>
+      <a href="#"><img src="images/incubation-logo.png" alt="Incubation Centre Logo" class="header-logo"></a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link has-dropdown">About Us <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="about.html#our-story" class="dropdown-link"><span class="icon">📖</span> Our Story</a>
+            <a href="about.html#inspiration" class="dropdown-link"><span class="icon">⭐</span> Our Inspiration</a>
+            <a href="about.html#principal" class="dropdown-link"><span class="icon">🎓</span> Principal</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="services.html" class="nav-link has-dropdown">Services <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="services.html#web-dev" class="dropdown-link"><span class="icon">🌐</span> Web Development</a>
+            <a href="services.html#app-dev" class="dropdown-link"><span class="icon">📱</span> App Development</a>
+            <a href="services.html#cloud" class="dropdown-link"><span class="icon">☁️</span> Cloud Hosting</a>
+            <a href="services.html#custom" class="dropdown-link"><span class="icon">⚙️</span> Custom Software</a>
+            <a href="services.html#domain" class="dropdown-link"><span class="icon">🌍</span> Domain Registration</a>
+            <a href="services.html#ecommerce" class="dropdown-link"><span class="icon">🛒</span> E-commerce Development</a>
+            <a href="services.html#digital-marketing" class="dropdown-link"><span class="icon">📣</span> Digital Marketing</a>
+            <a href="services.html#web-crm" class="dropdown-link"><span class="icon">🧩</span> Website + CRM</a>
+            <a href="services.html#graphics" class="dropdown-link"><span class="icon">🎨</span> Graphics Design</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="Our-Clients.html" class="nav-link active">Our Clients</a>
+        </li>
+        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+        <li class="nav-item"><a href="team.html" class="nav-link">Our Team</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>Our Clients</h1>
+    <p>Showcasing Our Best Work & Digital Solutions</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>/</span> <span>Our Clients</span>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">🗂️ Portfolio</div>
+        <h2 class="section-title">Our Real Client Projects</h2>
+        <p class="section-subtitle">These are live websites delivered by DYPCOEI Incubation Centre for real organizations and academic leaders.</p>
+      </div>
+
+      <div class="projects-grid stagger-children">
+        <a class="project-card-link" href="https://ubparams.dypcoeiincubationcentre.com/" target="_blank" rel="noopener noreferrer" aria-label="Open UBPARAMS website">
+          <div class="glass-card project-card reveal">
+            <div class="project-image">
+              <img src="project-photos/ubparams.png" alt="UBPARAMS website preview">
+            </div>
+            <div class="project-body">
+              <h3>UBPARAMS Website</h3>
+              <p>Official website for Union Bank Pensioners and Retirees Association Maharashtra State, featuring pension support resources, medical insurance guidance, circulars, downloads, events, and member-first updates.</p>
+              <p class="project-visit">Visit Live Website ↗</p>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card-link" href="https://drsureshmali.in/" target="_blank" rel="noopener noreferrer" aria-label="Open Dr. Suresh Mali portfolio">
+          <div class="glass-card project-card reveal">
+            <div class="project-image">
+              <img src="project-photos/principal-portfolio.png" alt="Dr. Suresh Mali portfolio preview">
+            </div>
+            <div class="project-body">
+              <h3>DYPCOEI Principal Portfolio</h3>
+              <p>Personal academic portfolio website for Dr. Suresh N. Mali, presenting leadership journey, research impact, publications, patents, gallery, and official institutional contact information in a professional format.</p>
+              <p class="project-visit">Visit Live Website ↗</p>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card-link" href="https://dralpanaadsul.dypcoeifaculty.in/" target="_blank" rel="noopener noreferrer" aria-label="Open Dr. Alpana Adsul portfolio">
+          <div class="glass-card project-card reveal">
+            <div class="project-image">
+              <img src="project-photos/hod-comp.png" alt="Dr. Alpana Adsul portfolio preview">
+            </div>
+            <div class="project-body">
+              <h3>DYPCOEI HOD Comp Engg Portfolio</h3>
+              <p>Professional portfolio for Dr. Alpana P. Adsul (HOD, Computer Engineering) covering biography, research domains, publications, mentoring contributions, certifications, and faculty outreach details.</p>
+              <p class="project-visit">Visit Live Website ↗</p>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card-link" href="https://thelittlescholar-preschool.com/" target="_blank" rel="noopener noreferrer" aria-label="Open The Little Scholar Preschool website">
+          <div class="glass-card project-card reveal">
+            <div class="project-image">
+              <img src="project-photos/little-scholar.png" alt="The Little Scholar Preschool website preview">
+            </div>
+            <div class="project-body">
+              <h3>The Little Scholar Preschool Website</h3>
+              <p>A vibrant preschool website designed to showcase programs, admissions-focused content, gallery highlights, parent trust signals, and contact workflows for school visits and enquiries.</p>
+              <p class="project-visit">Visit Live Website ↗</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="section-header reveal" style="margin-top: var(--space-3xl);">
+        <div class="section-label">✅ Delivery Scale</div>
+        <h3 class="section-title" style="font-size: clamp(1.5rem, 2.4vw, 2rem);">25+ Professional Faculty Portfolios Completed</h3>
+        <p class="section-subtitle">Beyond the projects shown above, we have successfully delivered 25+ websites and digital solutions for academic, organizational, and service-focused clients.</p>
+      </div>
+
+      <div class="section-header reveal" style="margin-top: var(--space-2xl);">
+        <div class="section-label">🛠 Ongoing Work</div>
+        <h3 class="section-title" style="font-size: clamp(1.5rem, 2.4vw, 2rem);">Currently Ongoing Projects</h3>
+      </div>
+
+      <div class="projects-grid stagger-children">
+        <div class="glass-card project-card reveal">
+          <div class="project-body">
+            <h3>Bunny Land Pre School, Talegaon Dabhade, Pune</h3>
+            <p>Design and development of a modern school website focused on admissions, academic information, notices, and parent-friendly navigation.</p>
+            <div class="project-tech">
+              <span class="tag">UI/UX</span>
+              <span class="tag tag-cyan">Responsive Web</span>
+              <span class="tag tag-pink">Education</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card project-card reveal">
+          <div class="project-body">
+            <h3>E-commerce Website for Electronics Products</h3>
+            <p>Complete e-commerce platform design for electronics products with product catalog, search and filtering, cart flow, and conversion-oriented interface planning.</p>
+            <div class="project-tech">
+              <span class="tag">E-commerce</span>
+              <span class="tag tag-cyan">Product Catalog</span>
+              <span class="tag tag-pink">Checkout UX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container" style="text-align: center;">
+      <div class="reveal">
+        <div class="section-label">🚀 Start Your Project</div>
+        <h2 class="section-title">Have an Idea? Let's Build It!</h2>
+        <p class="section-subtitle" style="margin-bottom: var(--space-2xl);">We're always looking for new challenges. Let's create something amazing together.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg">Start a Project →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="gradient-text" style="font-size: 1.25rem; font-weight: 800;">DYPCOEI Incubation Centre</h3>
+          <p>Student-run software company at DYPCOEI offering full-stack development, apps, cloud hosting and more with unparalleled value.</p>
+          <div class="footer-social"><a href="#">in</a><a href="https://www.facebook.com/share/1CTGafyeJf/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">⌨</a><a href="https://www.instagram.com/dypcoei_incubation_centre?utm_source=qr&amp;igsh=MXRpeHQzN3YwMXI3Zw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a><a href="https://x.com/dypcoei_ic" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a></div>
+        </div>
+        <div class="footer-column"><h4>Services</h4><ul><li><a href="services.html#web-dev">Web Development</a></li><li><a href="services.html#app-dev">App Development</a></li><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html#cloud">Cloud Hosting</a></li></ul></div>
+        <div class="footer-column"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="team.html">Our Team</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-column"><h4>Portfolio</h4><ul><li><a href="Our-Clients.html">Our Clients</a></li><li><a href="index.html#testimonials">Client Reviews</a></li><li><a href="contact.html">Start Project</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 DYPCOEI Incubation Centre. All rights reserved. | Crafted with ❤️ by Academic Developers</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919096622683" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">💬</a>
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

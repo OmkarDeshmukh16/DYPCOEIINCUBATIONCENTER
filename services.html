@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | DYPCOEI Incubation Centre</title>
+  <meta name="description" content="Explore our comprehensive digital services — web development, app development, cloud hosting, custom software, UI/UX design and more.">
+  <meta property="og:title" content="Our Services - DYPCOEI Incubation Centre">
+  <meta name="theme-color" content="#0a0a1a">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.jfif">
+  <script language="JavaScript">
+    document.onkeypress = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    document.onmousedown = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    document.onkeydown = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    var isNS = (navigator.appName == "Netscape") ? 1 : 0;
+
+    if (navigator.appName == "Netscape") document.captureEvents(Event.MOUSEDOWN || Event.MOUSEUP);
+
+    function mischandler() {
+        return false;
+    }
+
+    function mousehandler(e) {
+        var myevent = (isNS) ? e : event;
+        var eventbutton = (isNS) ? myevent.which : myevent.button;
+        if ((eventbutton == 2) || (eventbutton == 3)) return false;
+    }
+    document.oncontextmenu = mischandler;
+    document.onmousedown = mousehandler;
+  </script>
+</head>
+<body>
+  <div class="loader"><div class="loader-spinner"></div></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="top-header">
+    <div class="container">
+      <a href="#"><img src="images/college-logo.png" alt="DYPCOEI Logo" class="header-logo"></a>
+      <div class="header-center">
+        <h1 class="header-title">Dr. D.Y. Patil College of Engineering &amp; Innovation</h1>
+        <p class="header-tagline">DYPCOEI INCUBATION CENTRE, Talegaon, Pune - 410 507</p>
+      </div>
+      <a href="#"><img src="images/incubation-logo.png" alt="Incubation Centre Logo" class="header-logo"></a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link has-dropdown">About Us <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="about.html#our-story" class="dropdown-link"><span class="icon">📖</span> Our Story</a>
+            <a href="about.html#inspiration" class="dropdown-link"><span class="icon">⭐</span> Our Inspiration</a>
+            <a href="about.html#principal" class="dropdown-link"><span class="icon">🎓</span> Principal</a>
+            <a href="about.html#hod-cse" class="dropdown-link"><span class="icon">💻</span> HOD - CSE</a>
+            <a href="about.html#hod-aiml" class="dropdown-link"><span class="icon">🤖</span> HOD - AI/ML & DS</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="services.html" class="nav-link has-dropdown active">Services <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="#web-dev" class="dropdown-link"><span class="icon">🌐</span> Web Development</a>
+            <a href="#app-dev" class="dropdown-link"><span class="icon">📱</span> App Development</a>
+            <a href="#cloud" class="dropdown-link"><span class="icon">☁️</span> Cloud Hosting</a>
+            <a href="#custom" class="dropdown-link"><span class="icon">⚙️</span> Custom Software</a>
+            <a href="#domain" class="dropdown-link"><span class="icon">🌍</span> Domain Registration</a>
+            <a href="#ecommerce" class="dropdown-link"><span class="icon">🛒</span> E-commerce Development</a>
+            <a href="#digital-marketing" class="dropdown-link"><span class="icon">📣</span> Digital Marketing</a>
+            <a href="#web-crm" class="dropdown-link"><span class="icon">🧩</span> Website + CRM</a>
+            <a href="#graphics" class="dropdown-link"><span class="icon">🎨</span> Graphics Design</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="Our-Clients.html" class="nav-link">Our Clients</a>
+        </li>
+        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+        <li class="nav-item"><a href="team.html" class="nav-link">Our Team</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>Our Services</h1>
+    <p>Comprehensive Digital Solutions That Drive Results</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>/</span> <span>Services</span>
+    </div>
+  </section>
+
+  <!-- Services Intro -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">💼 What We Offer</div>
+        <h2 class="section-title">End-to-End Digital Solutions</h2>
+        <p class="section-subtitle">From concept to launch, we provide comprehensive digital solutions that drive results and exceed expectations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Web Development -->
+  <section class="section" id="web-dev" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <div class="section-label">🌐 Service 01</div>
+          <h2 style="font-size: var(--font-size-3xl); font-weight: 800; margin: var(--space-md) 0;">Website Development</h2>
+          <p style="color: var(--text-secondary); font-size: var(--font-size-lg); line-height: 1.8; margin-bottom: var(--space-xl);">
+            We build custom, responsive, and SEO-optimized websites that look stunning and perform flawlessly. From landing pages to complex web applications, our team delivers pixel-perfect designs with clean, maintainable code.
+          </p>
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-md);">What's Included:</h4>
+          <ul style="color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-sm); margin-bottom: var(--space-xl);">
+            <li>✅ Custom responsive design</li>
+            <li>✅ Frontend development (React, Vue.js, Next.js)</li>
+            <li>✅ Backend development (Node.js, Python)</li>
+            <li>✅ Database design & integration</li>
+            <li>✅ SEO optimization & performance tuning</li>
+            <li>✅ Cross-browser compatibility</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <span class="tag">React</span>
+            <span class="tag tag-cyan">Next.js</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag tag-pink">TypeScript</span>
+            <span class="tag">Node.js</span>
+            <span class="tag tag-cyan">HTML/CSS</span>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="glass-card service-feature-card">
+            <div class="service-feature-media">
+              <img src="images/services/web_dev_diagram.jpg" alt="Responsive website development visual" loading="lazy">
+            </div>
+            <div class="service-feature-content">
+              <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Modern Web Apps</h3>
+              <p style="color: var(--text-secondary);">Lightning-fast, scalable, and beautifully designed websites that convert visitors into customers.</p>
+              <a href="contact.html" class="btn btn-primary">Get a Quote →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- App Development -->
+  <section class="section" id="app-dev">
+    <div class="container">
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <div class="glass-card service-feature-card">
+            <div class="service-feature-media">
+              <img src="images/services/user_app_development.png" alt="App development interface screenshot" loading="lazy">
+            </div>
+            <div class="service-feature-content">
+              <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Cross-Platform Apps</h3>
+              <p style="color: var(--text-secondary);">Native-performance mobile apps for iOS and Android from a single codebase.</p>
+              <a href="contact.html" class="btn btn-primary">Get a Quote →</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="section-label">📱 Service 02</div>
+          <h2 style="font-size: var(--font-size-3xl); font-weight: 800; margin: var(--space-md) 0;">App Development</h2>
+          <p style="color: var(--text-secondary); font-size: var(--font-size-lg); line-height: 1.8; margin-bottom: var(--space-xl);">
+            Build powerful mobile applications that your users will love. We specialize in cross-platform development, delivering native-quality experiences on both iOS and Android with a single codebase.
+          </p>
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-md);">What's Included:</h4>
+          <ul style="color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-sm); margin-bottom: var(--space-xl);">
+            <li>✅ Cross-platform development</li>
+            <li>✅ Native-quality UI/UX</li>
+            <li>✅ Push notifications & real-time features</li>
+            <li>✅ API integration</li>
+            <li>✅ App store deployment</li>
+            <li>✅ Performance optimization</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <span class="tag">Flutter</span>
+            <span class="tag tag-cyan">React Native</span>
+            <span class="tag tag-pink">Kotlin</span>
+            <span class="tag">Swift</span>
+            <span class="tag tag-cyan">Firebase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cloud Hosting -->
+  <section class="section" id="cloud" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <div class="section-label">☁️ Service 03</div>
+          <h2 style="font-size: var(--font-size-3xl); font-weight: 800; margin: var(--space-md) 0;">Cloud Hosting & DevOps</h2>
+          <p style="color: var(--text-secondary); font-size: var(--font-size-lg); line-height: 1.8; margin-bottom: var(--space-xl);">
+            Scalable, secure cloud infrastructure with 99.9% uptime guarantee. We handle everything from server setup to automated deployment pipelines, so you can focus on building your product.
+          </p>
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-md);">What's Included:</h4>
+          <ul style="color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-sm); margin-bottom: var(--space-xl);">
+            <li>✅ Cloud server setup & management</li>
+            <li>✅ CI/CD pipeline configuration</li>
+            <li>✅ Container orchestration</li>
+            <li>✅ SSL/HTTPS configuration</li>
+            <li>✅ Performance monitoring & alerts</li>
+            <li>✅ Automated backups & disaster recovery</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <span class="tag">AWS</span>
+            <span class="tag tag-cyan">Docker</span>
+            <span class="tag tag-pink">GitHub Actions</span>
+            <span class="tag">Nginx</span>
+            <span class="tag tag-cyan">Linux</span>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="glass-card service-feature-card">
+            <div class="service-feature-media">
+              <img src="images/services/user_cloud_hosting.png" alt="Cloud hosting dashboard screenshot" loading="lazy">
+            </div>
+            <div class="service-feature-content">
+              <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Cloud Infrastructure</h3>
+              <p style="color: var(--text-secondary);">Bulletproof cloud hosting with automated deployments and round-the-clock monitoring.</p>
+              <a href="contact.html" class="btn btn-primary">Get a Quote →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Software -->
+  <section class="section" id="custom">
+    <div class="container">
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <div class="glass-card service-feature-card">
+            <div class="service-feature-media">
+              <img src="images/services/user_custom_software.png" alt="Custom software visual" loading="lazy">
+            </div>
+            <div class="service-feature-content">
+              <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Tailored Solutions</h3>
+              <p style="color: var(--text-secondary);">Software built specifically for your business challenges, designed to scale with your growth.</p>
+              <a href="contact.html" class="btn btn-primary">Get a Quote →</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="section-label">⚙️ Service 04</div>
+          <h2 style="font-size: var(--font-size-3xl); font-weight: 800; margin: var(--space-md) 0;">Custom Software Solutions</h2>
+          <p style="color: var(--text-secondary); font-size: var(--font-size-lg); line-height: 1.8; margin-bottom: var(--space-xl);">
+            Every business is unique, and so should be its software. We build tailored solutions that solve your specific challenges — from ERP systems and automation tools to data management platforms.
+          </p>
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-md);">What's Included:</h4>
+          <ul style="color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-sm); margin-bottom: var(--space-xl);">
+            <li>✅ Requirements analysis & system design</li>
+            <li>✅ Custom application development</li>
+            <li>✅ Database architecture & optimization</li>
+            <li>✅ API development & third-party integrations</li>
+            <li>✅ Automated testing & QA</li>
+            <li>✅ Post-launch maintenance & support</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <span class="tag">Node.js</span>
+            <span class="tag tag-cyan">Python</span>
+            <span class="tag tag-pink">PostgreSQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag tag-cyan">REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Domain Registration -->
+  <section class="section" id="domain" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <div class="section-label">🌍 Service 05</div>
+          <h2 style="font-size: var(--font-size-3xl); font-weight: 800; margin: var(--space-md) 0;">Domain Name Registration</h2>
+          <p style="color: var(--text-secondary); font-size: var(--font-size-lg); line-height: 1.8; margin-bottom: var(--space-xl);">
+            Build a strong digital identity with the right domain strategy. We help businesses secure, configure, and manage domains professionally from launch to renewal.
+          </p>
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-md);">What's Included:</h4>
+          <ul style="color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-sm); margin-bottom: var(--space-xl);">
+            <li>✅ Domain naming and availability consultation</li>
+            <li>✅ Registration for .com, .in, .org and custom TLDs</li>
+            <li>✅ DNS setup, subdomain, and email routing configuration</li>
+            <li>✅ Renewal reminders and domain ownership support</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <span class="tag">GoDaddy</span>
+            <span class="tag tag-cyan">Namecheap</span>
+            <span class="tag tag-pink">Cloudflare DNS</span>
+            <span class="tag">Google Workspace</span>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="glass-card service-feature-card">
+            <div class="service-feature-media">
+              <img src="images/services/user_domain_registration.png" alt="Domain registration interface screenshot" loading="lazy">
+            </div>
+            <div class="service-feature-content">
+              <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Brand Domain Setup</h3>
+              <p style="color: var(--text-secondary);">Professional domain setup that keeps your brand secure, visible, and ready to scale.</p>
+              <a href="contact.html" class="btn btn-primary">Get a Quote →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- E-commerce Development -->
+  <section class="section" id="ecommerce">
+    <div class="container">
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <div class="glass-card service-feature-card">
+            <div class="service-feature-media">
+              <img src="images/services/user_ecommerce.png" alt="E-commerce website development visual" loading="lazy">
+            </div>
+            <div class="service-feature-content">
+              <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Online Store Systems</h3>
+              <p style="color: var(--text-secondary);">Conversion-focused e-commerce websites built for smooth shopping and easy order management.</p>
+              <a href="contact.html" class="btn btn-primary">Get a Quote →</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="section-label">🛒 Service 06</div>
+          <h2 style="font-size: var(--font-size-3xl); font-weight: 800; margin: var(--space-md) 0;">E-commerce Website Development</h2>
+          <p style="color: var(--text-secondary); font-size: var(--font-size-lg); line-height: 1.8; margin-bottom: var(--space-xl);">
+            Launch powerful online stores that drive sales and improve customer experience with fast checkout, clean catalog design, and complete backend control.
+          </p>
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-md);">What's Included:</h4>
+          <ul style="color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-sm); margin-bottom: var(--space-xl);">
+            <li>✅ Product catalog, categories, filters, and search</li>
+            <li>✅ Secure payment gateway and checkout integration</li>
+            <li>✅ Order tracking, inventory, and customer account modules</li>
+            <li>✅ Mobile optimization and SEO-ready architecture</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <span class="tag">Shopify</span>
+            <span class="tag tag-cyan">WooCommerce</span>
+            <span class="tag tag-pink">Razorpay</span>
+            <span class="tag">Stripe</span>
+            <span class="tag tag-cyan">Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Digital Marketing -->
+  <section class="section" id="digital-marketing" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <div class="section-label">📣 Service 07</div>
+          <h2 style="font-size: var(--font-size-3xl); font-weight: 800; margin: var(--space-md) 0;">Digital and Social Media Marketing</h2>
+          <p style="color: var(--text-secondary); font-size: var(--font-size-lg); line-height: 1.8; margin-bottom: var(--space-xl);">
+            Accelerate growth with channel-specific campaigns that increase brand visibility, engagement, and qualified lead generation.
+          </p>
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-md);">What's Included:</h4>
+          <ul style="color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-sm); margin-bottom: var(--space-xl);">
+            <li>✅ Social media strategy and content calendar planning</li>
+            <li>✅ Creative post design, copywriting, and campaign assets</li>
+            <li>✅ Paid ad campaign setup and audience targeting</li>
+            <li>✅ Monthly performance reporting and optimization</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <span class="tag">Meta Ads</span>
+            <span class="tag tag-cyan">Google Ads</span>
+            <span class="tag tag-pink">LinkedIn</span>
+            <span class="tag">YouTube</span>
+            <span class="tag tag-cyan">Canva Pro</span>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="glass-card service-feature-card">
+            <div class="service-feature-media">
+              <img src="images/services/user_digital_marketing.png" alt="Digital and social media marketing visual" loading="lazy">
+            </div>
+            <div class="service-feature-content">
+              <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Growth Campaigns</h3>
+              <p style="color: var(--text-secondary);">Performance-focused digital campaigns to turn attention into measurable business results.</p>
+              <a href="contact.html" class="btn btn-primary">Get a Quote →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Website + CRM -->
+  <section class="section" id="web-crm">
+    <div class="container">
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <div class="glass-card service-feature-card">
+            <div class="service-feature-media">
+              <img src="images/services/crm_diagram.jpg" alt="Website CRM interface screenshot" loading="lazy">
+            </div>
+            <div class="service-feature-content">
+              <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Website + CRM Stack</h3>
+              <p style="color: var(--text-secondary);">Integrated web and CRM setup for better lead tracking, faster follow-up, and higher conversions.</p>
+              <a href="contact.html" class="btn btn-primary">Get a Quote →</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="section-label">🧩 Service 08</div>
+          <h2 style="font-size: var(--font-size-3xl); font-weight: 800; margin: var(--space-md) 0;">Website Development + CRM Software</h2>
+          <p style="color: var(--text-secondary); font-size: var(--font-size-lg); line-height: 1.8; margin-bottom: var(--space-xl);">
+            We connect your website with CRM workflows so every enquiry is captured, assigned, tracked, and converted through automated pipelines.
+          </p>
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-md);">What's Included:</h4>
+          <ul style="color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-sm); margin-bottom: var(--space-xl);">
+            <li>✅ Lead capture forms and landing page integration</li>
+            <li>✅ CRM setup for pipeline stages, tasks, and owners</li>
+            <li>✅ Email/WhatsApp follow-up automation</li>
+            <li>✅ Dashboard for lead source and conversion tracking</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <span class="tag">HubSpot</span>
+            <span class="tag tag-cyan">Zoho CRM</span>
+            <span class="tag tag-pink">Webhooks</span>
+            <span class="tag">Automation</span>
+            <span class="tag tag-cyan">Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Graphics Design -->
+  <section class="section" id="graphics" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <div class="section-label">🎨 Service 09</div>
+          <h2 style="font-size: var(--font-size-3xl); font-weight: 800; margin: var(--space-md) 0;">Graphics Design</h2>
+          <p style="color: var(--text-secondary); font-size: var(--font-size-lg); line-height: 1.8; margin-bottom: var(--space-xl);">
+            Create a consistent visual identity with design assets that support digital campaigns, product launches, and day-to-day brand communication.
+          </p>
+          <h4 style="color: var(--text-primary); margin-bottom: var(--space-md);">What's Included:</h4>
+          <ul style="color: var(--text-secondary); display: flex; flex-direction: column; gap: var(--space-sm); margin-bottom: var(--space-xl);">
+            <li>✅ Logo concepts and brand color/typography kit</li>
+            <li>✅ Social media creatives and ad banners</li>
+            <li>✅ Website graphics, icons, and UI visual assets</li>
+            <li>✅ Brochures, flyers, and print-ready marketing designs</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <span class="tag">Figma</span>
+            <span class="tag tag-cyan">Adobe Photoshop</span>
+            <span class="tag tag-pink">Illustrator</span>
+            <span class="tag">Canva</span>
+            <span class="tag tag-cyan">Brand Guidelines</span>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="glass-card service-feature-card">
+            <div class="service-feature-media">
+              <img src="images/services/user_graphics_design.jpg" alt="Graphics design interface screenshot" loading="lazy">
+            </div>
+            <div class="service-feature-content">
+              <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-sm);">Creative Design Studio</h3>
+              <p style="color: var(--text-secondary);">Design systems and marketing creatives that make your brand visually memorable.</p>
+              <a href="contact.html" class="btn btn-primary">Get a Quote →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container" style="text-align:center;">
+      <div class="reveal">
+        <div class="section-label">🚀 Ready to Start?</div>
+        <h2 class="section-title">Let's Build Your Dream Project</h2>
+        <p class="section-subtitle" style="margin-bottom: var(--space-2xl);">Have a project in mind? Let's discuss how we can bring your vision to life.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg">Contact Us →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="gradient-text" style="font-size: 1.25rem; font-weight: 800;">DYPCOEI Incubation Centre <br>Varale, Talegaon, Pune - 410 507 </h3>
+          <p>Student-run software company at DYPCOEI offering full-stack development, apps, cloud hosting and more with unparalleled value.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="https://www.facebook.com/share/1LNAyJo9cu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">⌨</a>
+            <a href="https://www.instagram.com/dypcoei_incubation_centre?utm_source=qr&amp;igsh=MXRpeHQzN3YwMXI3Zw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+            <a href="https://x.com/dypcoei_ic" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#web-dev">Web Development</a></li>
+            <li><a href="#app-dev">App Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="#cloud">Cloud Hosting</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Portfolio</h4>
+          <ul>
+            <li><a href="Our-Clients.html">Our Clients</a></li>
+
+            <li><a href="index.html#testimonials">Client Reviews</a></li>
+            <li><a href="contact.html">Start Project</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DYPCOEI Incubation Centre. All rights reserved. | Crafted with ❤️ by Academic Developers</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919096622683" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">💬</a>
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

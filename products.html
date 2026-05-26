@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | DYPCOEI Incubation Centre</title>
+  <meta name="description" content="Explore software products built and sold by DYPCOEI Incubation Centre.">
+  <meta name="theme-color" content="#0a0a1a">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.jfif">
+  <script language="JavaScript">
+    document.onkeypress = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    document.onmousedown = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    document.onkeydown = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    var isNS = (navigator.appName == "Netscape") ? 1 : 0;
+
+    if (navigator.appName == "Netscape") document.captureEvents(Event.MOUSEDOWN || Event.MOUSEUP);
+
+    function mischandler() {
+        return false;
+    }
+
+    function mousehandler(e) {
+        var myevent = (isNS) ? e : event;
+        var eventbutton = (isNS) ? myevent.which : myevent.button;
+        if ((eventbutton == 2) || (eventbutton == 3)) return false;
+    }
+    document.oncontextmenu = mischandler;
+    document.onmousedown = mousehandler;
+  </script>
+</head>
+<body>
+  <div class="loader"><div class="loader-spinner"></div></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="top-header">
+    <div class="container">
+      <a href="#"><img src="images/college-logo.png" alt="DYPCOEI Logo" class="header-logo"></a>
+      <div class="header-center">
+        <h1 class="header-title">Dr. D.Y. Patil College of Engineering &amp; Innovation</h1>
+        <p class="header-tagline">DYPCOEI INCUBATION CENTRE, Talegaon, Pune - 410 507</p>
+      </div>
+      <a href="#"><img src="images/incubation-logo.png" alt="Incubation Centre Logo" class="header-logo"></a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link has-dropdown">About Us <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="about.html#our-story" class="dropdown-link"><span class="icon">📖</span> Our Story</a>
+            <a href="about.html#inspiration" class="dropdown-link"><span class="icon">⭐</span> Our Inspiration</a>
+            <a href="about.html#principal" class="dropdown-link"><span class="icon">🎓</span> Principal</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="services.html" class="nav-link has-dropdown">Services <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="services.html#web-dev" class="dropdown-link"><span class="icon">🌐</span> Web Development</a>
+            <a href="services.html#app-dev" class="dropdown-link"><span class="icon">📱</span> App Development</a>
+            <a href="services.html#cloud" class="dropdown-link"><span class="icon">☁️</span> Cloud Hosting</a>
+            <a href="services.html#custom" class="dropdown-link"><span class="icon">⚙️</span> Custom Software</a>
+            <a href="services.html#domain" class="dropdown-link"><span class="icon">🌍</span> Domain Registration</a>
+            <a href="services.html#ecommerce" class="dropdown-link"><span class="icon">🛒</span> E-commerce Development</a>
+            <a href="services.html#digital-marketing" class="dropdown-link"><span class="icon">📣</span> Digital Marketing</a>
+            <a href="services.html#web-crm" class="dropdown-link"><span class="icon">🧩</span> Website + CRM</a>
+            <a href="services.html#graphics" class="dropdown-link"><span class="icon">🎨</span> Graphics Design</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="Our-Clients.html" class="nav-link">Our Clients</a></li>
+        <li class="nav-item"><a href="products.html" class="nav-link active">Products</a></li>
+        <li class="nav-item"><a href="team.html" class="nav-link">Our Team</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>Our Products</h1>
+    <p>Software Solutions We Build and Sell</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>/</span> <span>Products</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">OUR PRODUCTS</div>
+        <h2 class="section-title">Ready-to-Deploy Digital Platforms</h2>
+        <p class="section-subtitle">These are the products we made and we sell it.</p>
+      </div>
+
+      <div class="stagger-children" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-lg);">
+        <div class="glass-card reveal visual-service-card" style="padding: var(--space-xl); display:flex; flex-direction:column; gap: var(--space-md);">
+          <div class="service-card-visual is-product">
+            <img src="images/recruitment_portal_1775914343835.png" alt="Job recruitment portal visual" loading="lazy">
+          </div>
+          <h3>JOB RECRUITMENT PORTAL</h3>
+          <p style="color: var(--text-secondary);">Complete hiring workflow platform for job posting, applications, and candidate tracking.</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">Enquire Now</a>
+        </div>
+        <div class="glass-card reveal visual-service-card" style="padding: var(--space-xl); display:flex; flex-direction:column; gap: var(--space-md);">
+          <div class="service-card-visual is-product">
+            <img src="images/services/school-erp-features.png" alt="School ERP software visual" loading="lazy">
+          </div>
+          <h3>SCHOOL ERP SOFTWARE</h3>
+          <p style="color: var(--text-secondary);">Centralized school management for attendance, fees, exams, communication, and reports.</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">Enquire Now</a>
+        </div>
+        <div class="glass-card reveal visual-service-card" style="padding: var(--space-xl); display:flex; flex-direction:column; gap: var(--space-md);">
+          <div class="service-card-visual is-product">
+            <img src="images/services/college-erp-features.png" alt="College ERP software visual" loading="lazy">
+          </div>
+          <h3>COLLEGE ERP SOFTWARE</h3>
+          <p style="color: var(--text-secondary);">End-to-end academic and administrative platform for colleges and higher education institutes.</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">Enquire Now</a>
+        </div>
+        <div class="glass-card reveal visual-service-card" style="padding: var(--space-xl); display:flex; flex-direction:column; gap: var(--space-md);">
+          <div class="service-card-visual is-product">
+            <img src="images/services/crm_diagram.jpg" alt="CRM Software visual" loading="lazy">
+          </div>
+          <h3>CRM SOFTWARE</h3>
+          <p style="color: var(--text-secondary);">Customer relationship and lead management system built to improve sales follow-up.</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">Enquire Now</a>
+        </div>
+        <div class="glass-card reveal visual-service-card" style="padding: var(--space-xl); display:flex; flex-direction:column; gap: var(--space-md);"><div class="service-card-visual is-product"><img src="images/services/cet-portal-features.png" alt="CET Portal visual" loading="lazy"></div><h3>CET PORTAL</h3>
+          <p style="color: var(--text-secondary);">Comprehensive entrance test portal for registrations, hall tickets, results, and analytics.</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">Enquire Now</a>
+        </div>
+        <div class="glass-card reveal visual-service-card" style="padding: var(--space-xl); display:flex; flex-direction:column; gap: var(--space-md);"><div class="service-card-visual is-product"><img src="images/services/gram-panchyat-portal-features.png" alt="Digital Gram Panchyat Portal visual" loading="lazy"></div><h3>DIGITAL GRAM PANCHYAT PORTAL</h3>
+          <p style="color: var(--text-secondary);">Digital governance platform for village administration, citizen services, and records.</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">Enquire Now</a>
+        </div>
+        <div class="glass-card reveal visual-service-card" style="padding: var(--space-xl); display:flex; flex-direction:column; gap: var(--space-md);"><div class="service-card-visual is-product"><img src="images/services/association-management-features.png" alt="Association Management Software visual" loading="lazy"></div><h3>ASSOCIATION MANAGEMENT SOFTWARE</h3>
+          <p style="color: var(--text-secondary);">Membership and operations suite for associations with notices, dues, and events.</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">Enquire Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="gradient-text" style="font-size: 1.25rem; font-weight: 800;">DYPCOEI Incubation Centre <br>Varale, Talegaon, Pune - 410 507 </h3>
+          <p>Student-run software company at DYPCOEI offering full-stack development, apps, cloud hosting and more with unparalleled value.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="https://www.facebook.com/share/1CTGafyeJf/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">⌨</a>
+            <a href="https://www.instagram.com/dypcoei_incubation_centre?utm_source=qr&amp;igsh=MXRpeHQzN3YwMXI3Zw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+            <a href="https://x.com/dypcoei_ic" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#web-dev">Web Development</a></li>
+            <li><a href="services.html#app-dev">App Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html#cloud">Cloud Hosting</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Portfolio</h4>
+          <ul>
+            <li><a href="Our-Clients.html">Our Clients</a></li>
+            <li><a href="index.html#testimonials">Client Reviews</a></li>
+            <li><a href="contact.html">Start Project</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DYPCOEI Incubation Centre. All rights reserved. | Crafted with ❤️ by Academic Developers</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919096622683" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">💬</a>
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

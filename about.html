@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | DYPCOEI Incubation Centre</title>
+  <meta name="description" content="Learn about DYPCOEI Incubation Centre, our leadership, vision, and the story behind our student-run software company.">
+  <meta property="og:title" content="About Us - DYPCOEI Incubation Centre">
+  <meta property="og:description" content="Our story, leadership, and vision for building the future of web development.">
+  <meta name="theme-color" content="#0a0a1a">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.jfif">
+  <script language="JavaScript">
+    document.onkeypress = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    document.onmousedown = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    document.onkeydown = function (event) {
+        event = (event || window.event);
+        if (event.keyCode == 123) {
+            return false;
+        }
+    }
+    var isNS = (navigator.appName == "Netscape") ? 1 : 0;
+
+    if (navigator.appName == "Netscape") document.captureEvents(Event.MOUSEDOWN || Event.MOUSEUP);
+
+    function mischandler() {
+        return false;
+    }
+
+    function mousehandler(e) {
+        var myevent = (isNS) ? e : event;
+        var eventbutton = (isNS) ? myevent.which : myevent.button;
+        if ((eventbutton == 2) || (eventbutton == 3)) return false;
+    }
+    document.oncontextmenu = mischandler;
+    document.onmousedown = mousehandler;
+  </script>
+</head>
+<body>
+  <div class="loader"><div class="loader-spinner"></div></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="top-header">
+    <div class="container">
+      <a href="#"><img src="images/college-logo.png" alt="DYPCOEI Logo" class="header-logo"></a>
+      <div class="header-center">
+        <h1 class="header-title">Dr. D.Y. Patil College of Engineering &amp; Innovation</h1>
+        <p class="header-tagline">DYPCOEI INCUBATION CENTRE, Talegaon, Pune - 410 507</p>
+      </div>
+      <a href="#"><img src="images/incubation-logo.png" alt="Incubation Centre Logo" class="header-logo"></a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link has-dropdown active">About Us <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="#our-story" class="dropdown-link"><span class="icon">📖</span> Our Story</a>
+            <a href="#inspiration" class="dropdown-link"><span class="icon">⭐</span> Our Inspiration</a>
+            <a href="#president" class="dropdown-link"><span class="icon">🏛️</span> President</a>
+            <a href="#secretary" class="dropdown-link"><span class="icon">📋</span> Secretary</a>
+            <a href="#executive-director" class="dropdown-link"><span class="icon">🎯</span> Executive Director</a>
+            <a href="#principal" class="dropdown-link"><span class="icon">🎓</span> Principal</a>
+            <a href="#hod-cse" class="dropdown-link"><span class="icon">💻</span> HOD - CSE</a>
+            <a href="#hod-aiml" class="dropdown-link"><span class="icon">🤖</span> HOD - AI/ML & DS</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="services.html" class="nav-link has-dropdown">Services <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="services.html#web-dev" class="dropdown-link"><span class="icon">🌐</span> Web Development</a>
+            <a href="services.html#app-dev" class="dropdown-link"><span class="icon">📱</span> App Development</a>
+            <a href="services.html#cloud" class="dropdown-link"><span class="icon">☁️</span> Cloud Hosting</a>
+            <a href="services.html#custom" class="dropdown-link"><span class="icon">⚙️</span> Custom Software</a>
+            <a href="services.html#domain" class="dropdown-link"><span class="icon">🌍</span> Domain Registration</a>
+            <a href="services.html#ecommerce" class="dropdown-link"><span class="icon">🛒</span> E-commerce Development</a>
+            <a href="services.html#digital-marketing" class="dropdown-link"><span class="icon">📣</span> Digital Marketing</a>
+            <a href="services.html#web-crm" class="dropdown-link"><span class="icon">🧩</span> Website + CRM</a>
+            <a href="services.html#graphics" class="dropdown-link"><span class="icon">🎨</span> Graphics Design</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="Our-Clients.html" class="nav-link">Our Clients</a>
+        </li>
+        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+        <li class="nav-item"><a href="team.html" class="nav-link">Our Team</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>About Us</h1>
+    <p>Building the Future of Web Development</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>/</span> <span>About Us</span>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section class="section" id="our-story">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">📖 Our Story</div>
+        <h2 class="section-title">The Journey Begins</h2>
+      </div>
+      <div class="contact-grid" style="align-items: center;">
+        <div class="reveal-left">
+          <p style="font-size: var(--font-size-lg); color: var(--text-secondary); line-height: 1.9; margin-bottom: var(--space-xl);">
+            The DYPCOEI Incubation Centre was born from a simple idea — to bridge the gap between academic learning and industry-ready skills. Founded at 
+            <strong style="color: var(--text-primary);">Dr. D.Y. Patil College of Engineering and Innovation, Varale, Talegaon, Pune - 410 507</strong>, we are a 
+            <strong style="color: var(--primary-light);">student-run software company</strong> mentored by <strong style="color: var(--text-primary);">Mr. Swami Panjala</strong>, 
+            dedicated to building real-world digital solutions.
+          </p>
+          <p style="font-size: var(--font-size-lg); color: var(--text-secondary); line-height: 1.9; margin-bottom: var(--space-xl);">
+            With a team of <strong style="color: var(--primary-light);">80+ passionate Academic Developers</strong>, we work on projects spanning 
+            web development, mobile applications, cloud infrastructure, and custom software solutions. Our mission is to deliver 
+            <strong style="color: var(--text-primary);">professional-grade digital products</strong> while providing students with invaluable 
+            hands-on experience.
+          </p>
+          <div style="display: flex; gap: var(--space-lg); flex-wrap: wrap;">
+            <div class="tag" style="padding: 8px 20px; font-size: var(--font-size-sm);">🎯 Innovation First</div>
+            <div class="tag tag-cyan" style="padding: 8px 20px; font-size: var(--font-size-sm);">💡 Quality Code</div>
+            <div class="tag tag-pink" style="padding: 8px 20px; font-size: var(--font-size-sm);">🤝 Team Spirit</div>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="stats-banner" style="text-align: center;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2xl);">
+              <div>
+                <div class="count" data-count="80" data-suffix="+" style="font-size: var(--font-size-4xl);">0+</div>
+                <div class="label">Student Developers</div>
+              </div>
+              <div>
+                <div class="count" data-count="30" data-suffix="+" style="font-size: var(--font-size-4xl);">0</div>
+                <div class="label">Live Projects Delivered</div>
+              </div>
+              <div>
+                <div class="count" data-count="10" data-suffix="+" style="font-size: var(--font-size-4xl);">0+</div>
+                <div class="label">Technologies</div>
+              </div>
+              <div>
+                <div class="count" style="font-size: var(--font-size-4xl); background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">100%</div>
+                <div class="label">Remote-First</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="services-grid">
+        <div class="glass-card service-card reveal">
+          <div class="service-icon" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">🎯</div>
+          <h3>Our Mission</h3>
+          <p>To empower students with real-world software development experience while delivering professional-grade digital solutions to clients, bridging the gap between academia and industry.</p>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon" style="background: linear-gradient(135deg, #06b6d4, #0ea5e9);">🔭</div>
+          <h3>Our Vision</h3>
+          <p>To become a recognized centre of excellence in student-led software innovation, producing industry-ready developers and transforming how educational institutions approach technology education.</p>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon" style="background: linear-gradient(135deg, #f472b6, #ec4899);">💎</div>
+          <h3>Our Values</h3>
+          <p>Innovation, quality, collaboration, continuous learning, and integrity. We believe in building with purpose, coding with precision, and growing as a community of developers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership Section -->
+  <section class="section" id="leadership">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">🏛️ Leadership</div>
+        <h2 class="section-title">Guiding Visionaries</h2>
+        <p class="section-subtitle">The leaders who inspire and guide our journey of innovation.</p>
+      </div>
+
+      <!-- Our Inspiration -->
+      <div id="inspiration" style="margin-bottom: var(--space-4xl);">
+        <div class="glass-card reveal" style="text-align:center; padding: var(--space-3xl); max-width: 600px; margin: 0 auto;">
+          <div class="team-avatar" style="width: 150px; height: 150px; border: 3px solid var(--primary); margin: 0 auto var(--space-xl);">
+            <img src="images/leaders/Dr.DY Patil-Dada-2.jfif" alt="Padmashree Dr. D.Y. Patil">
+          </div>
+          <h3 style="font-size: var(--font-size-2xl); font-weight: 800;">Padmashree (Dr.) D. Y. Patil</h3>
+          <p class="team-role" style="font-size: var(--font-size-base);">Our Inspiration</p>
+          <p class="team-desc">Founder of D.Y. Patil Education Foundation, Pune. A visionary leader whose legacy inspires us to pursue excellence in education and innovation.</p>
+        </div>
+      </div>
+
+      <!-- Leadership Grid -->
+      <div class="leadership-grid stagger-children">
+        <div class="glass-card leader-card reveal" id="president">
+          <div class="avatar">
+            <img src="images/leaders/president.png" alt="Dr. Sushant Patil">
+          </div>
+          <h3>Dr. Sushant Patil</h3>
+          <p class="position">President</p>
+          <p class="desc">Leading the D.Y. Patil Education Foundation with a focus on innovation, research, and building world-class educational institutions.</p>
+        </div>
+
+        <div class="glass-card leader-card reveal" id="secretary">
+          <div class="avatar">
+            <img src="images/leaders/secretary.png" alt="Adv. Anuja Patil">
+          </div>
+          <h3>Adv. Anuja Patil</h3>
+          <p class="position">Secretary</p>
+          <p class="desc">Driving institutional excellence and student welfare through strategic planning and administrative leadership.</p>
+        </div>
+
+        <div class="glass-card leader-card reveal" id="executive-director">
+          <div class="avatar">
+            <img src="images/leaders/executive-director.png" alt="Mr. Vidyanand Mankar">
+          </div>
+          <h3>Mr. Vidyanand Mankar</h3>
+          <p class="position">Executive Director</p>
+          <p class="desc">Overseeing operational excellence and championing industry-academia partnerships for student growth.</p>
+        </div>
+
+        <div class="glass-card leader-card reveal" id="principal">
+          <div class="avatar">
+            <img src="images/leaders/principal.png" alt="Dr. Suresh Mali">
+          </div>
+          <h3>Dr. Suresh Mali</h3>
+          <p class="position">Principal</p>
+          <p class="desc">Fostering academic excellence and innovation, guiding DYPCOEI to become a premier engineering institution.</p>
+        </div>
+
+        <div class="glass-card leader-card reveal" id="hod-cse">
+          <div class="avatar">
+            <img src="images/leaders/hod-cse.jfif" alt="Prof. Dr. Alpana P. Adsul">
+          </div>
+          <h3>Prof. Dr. Alpana P. Adsul</h3>
+          <p class="position">HOD - Computer Engineering</p>
+          <p class="desc">Leading the Computer Engineering department with a focus on cutting-edge curriculum and research excellence.</p>
+        </div>
+
+        <div class="glass-card leader-card reveal" id="hod-aiml">
+          <div class="avatar">
+            <img src="images/leaders/hod-aiml.png" alt="Dr. Dipannita Mondal">
+          </div>
+          <h3>Dr. Dipannita Mondal</h3>
+          <p class="position">HOD - AI/DS & ML</p>
+          <p class="desc">Pioneering AI, Data Science and Machine Learning education, preparing students for the future of technology.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mentor Section -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">🧠 Our Mentor</div>
+        <h2 class="section-title">The Force Behind Our Success</h2>
+      </div>
+      <div class="glass-card reveal" style="text-align:center; padding: var(--space-3xl); max-width: 700px; margin: 0 auto;">
+        <div class="team-avatar" style="width: 150px; height: 150px; border: 3px solid var(--secondary); margin: 0 auto var(--space-xl);">
+          <img src="images/team/swami-panjala.jfif" alt="Mr. Swami Panjala">
+        </div>
+        <h3 style="font-size: var(--font-size-2xl); font-weight: 800;">Mr. Swami Panjala</h3>
+        <p class="team-role" style="font-size: var(--font-size-base); color: var(--secondary);">Founder and CEO @ Elite Softwares, Pune and<br> Incharge of Incubation Center - DYPCOEI</p>
+        <p class="team-desc" style="max-width: 500px; margin: var(--space-lg) auto 0;">Software service specialist leading technical innovation and web development strategy. Mentoring 80+ students to become industry-ready developers.</p>
+        <div style="display: flex; justify-content: center; gap: var(--space-md); margin-top: var(--space-xl);">
+          <a href="https://www.linkedin.com/in/swami-panjala-5aa27665/" target="_blank" class="team-link" title="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="gradient-text" style="font-size: 1.25rem; font-weight: 800;">DYPCOEI Incubation Centre <br>Varale, Talegaon, Pune - 410 507 </h3>
+          <p>Student-run software company at DYPCOEI offering full-stack development, apps, cloud hosting and more with unparalleled value.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="https://www.facebook.com/share/1LNAyJo9cu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">⌨</a>
+            <a href="https://www.instagram.com/dypcoei_incubation_centre?utm_source=qr&amp;igsh=MXRpeHQzN3YwMXI3Zw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+            <a href="https://x.com/dypcoei_ic" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#web-dev">Web Development</a></li>
+            <li><a href="services.html#app-dev">App Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html#cloud">Cloud Hosting</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Portfolio</h4>
+          <ul>
+            <li><a href="Our-Clients.html">Our Clients</a></li>
+
+            <li><a href="index.html#testimonials">Client Reviews</a></li>
+            <li><a href="contact.html">Start Project</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DYPCOEI Incubation Centre. All rights reserved. | Crafted with ❤️ by Academic Developers</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919096622683" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">💬</a>
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

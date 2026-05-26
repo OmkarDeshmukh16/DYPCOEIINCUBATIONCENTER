@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DYPCOEI Incubation Centre | Student-Run Software Company</title>
+  <meta name="description"
+    content="DYPCOEI Incubation Centre - A student-run software company at Dr. D.Y. Patil College of Engineering and Innovation. Web development, app development, cloud hosting & more.">
+  <meta property="og:title" content="DYPCOEI Incubation Centre">
+  <meta property="og:description"
+    content="80+ Academic Developers building cutting-edge digital solutions. Web, Mobile, Cloud & Custom Software.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0a1a">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.jfif">
+  <script language="JavaScript">
+    document.onkeypress = function (event) {
+      event = (event || window.event);
+      if (event.keyCode == 123) {
+        return false;
+      }
+    }
+    document.onmousedown = function (event) {
+      event = (event || window.event);
+      if (event.keyCode == 123) {
+        return false;
+      }
+    }
+    document.onkeydown = function (event) {
+      event = (event || window.event);
+      if (event.keyCode == 123) {
+        return false;
+      }
+    }
+    var isNS = (navigator.appName == "Netscape") ? 1 : 0;
+
+    if (navigator.appName == "Netscape") document.captureEvents(Event.MOUSEDOWN || Event.MOUSEUP);
+
+    function mischandler() {
+      return false;
+    }
+
+    function mousehandler(e) {
+      var myevent = (isNS) ? e : event;
+      var eventbutton = (isNS) ? myevent.which : myevent.button;
+      if ((eventbutton == 2) || (eventbutton == 3)) return false;
+    }
+    document.oncontextmenu = mischandler;
+    document.onmousedown = mousehandler;
+  </script>
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Particle Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Top Header -->
+  <header class="top-header">
+    <div class="container">
+      <a href="#"><img src="images/college-logo.png" alt="DYPCOEI Logo" class="header-logo"></a>
+      <div class="header-center">
+        <h1 class="header-title">Dr. D.Y. Patil College of Engineering &amp; Innovation</h1>
+        
+        <p class="header-tagline">DYPCOEI INCUBATION CENTRE, Talegaon, Pune - 410 507</p>
+      </div>
+      <a href="#"><img src="images/incubation-logo.png" alt="Incubation Centre Logo" class="header-logo"></a>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link has-dropdown">About Us <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="about.html#our-story" class="dropdown-link"><span class="icon">📖</span> Our Story</a>
+            <a href="about.html#inspiration" class="dropdown-link"><span class="icon">⭐</span> Our Inspiration</a>
+            <a href="about.html#president" class="dropdown-link"><span class="icon">🏛️</span> President</a>
+            <a href="about.html#secretary" class="dropdown-link"><span class="icon">📋</span> Secretary</a>
+            <a href="about.html#executive-director" class="dropdown-link"><span class="icon">🎯</span> Executive
+              Director</a>
+            <a href="about.html#principal" class="dropdown-link"><span class="icon">🎓</span> Principal</a>
+            <a href="about.html#hod-cse" class="dropdown-link"><span class="icon">💻</span> HOD - CSE</a>
+            <a href="about.html#hod-aiml" class="dropdown-link"><span class="icon">🤖</span> HOD - AI/ML & DS</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="services.html" class="nav-link has-dropdown">Services <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="services.html#web-dev" class="dropdown-link"><span class="icon">🌐</span> Web Development</a>
+            <a href="services.html#app-dev" class="dropdown-link"><span class="icon">📱</span> App Development</a>
+            <a href="services.html#cloud" class="dropdown-link"><span class="icon">☁️</span> Cloud Hosting</a>
+            <a href="services.html#custom" class="dropdown-link"><span class="icon">⚙️</span> Custom Software</a>
+            <a href="services.html#domain" class="dropdown-link"><span class="icon">🌍</span> Domain Registration</a>
+            <a href="services.html#ecommerce" class="dropdown-link"><span class="icon">🛒</span> E-commerce
+              Development</a>
+            <a href="services.html#digital-marketing" class="dropdown-link"><span class="icon">📣</span> Digital
+              Marketing</a>
+            <a href="services.html#web-crm" class="dropdown-link"><span class="icon">🧩</span> Website + CRM</a>
+            <a href="services.html#graphics" class="dropdown-link"><span class="icon">🎨</span> Graphics Design</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="Our-Clients.html" class="nav-link">Our Clients</a>
+        </li>
+        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+        <li class="nav-item"><a href="team.html" class="nav-link">Our Team</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="section-label">🚀 Student-Run Software Company</div>
+          <h1>Building Tomorrow's <span class="gradient-text">Digital Solutions</span></h1>
+          <p>From concept to launch, we provide comprehensive digital solutions that drive results and exceed
+            expectations. Powered by 80+ Academic Developers.</p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-primary btn-lg">Explore Services →</a>
+            <a href="contact.html" class="btn btn-secondary btn-lg">Get In Touch</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-number" data-count="80" data-suffix="+">0+</div>
+              <div class="stat-label">Developers</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="30" data-suffix="+">0+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="10" data-suffix="+">0+</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Support</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Carousel -->
+        <div class="hero-carousel reveal-right">
+          <div class="carousel-container">
+            <div class="carousel-track" id="carouselTrack">
+              
+              <div class="carousel-slide">
+                <img src="images/services/web_dev_diagram.jpg" alt="Web Development Diagram" loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/crm_diagram.jpg" alt="CRM Diagram" loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/user_digital_marketing.png" alt="Digital Marketing Process" loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/user_ecommerce.png" alt="E-commerce Process" loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/user_domain_registration.png" alt="Domain Registration Process"
+                  loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/user_cloud_hosting.png" alt="Cloud Hosting Process" loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/user_custom_software.png" alt="Custom Software Process" loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/user_app_development.png" alt="App Development Process" loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/user_graphics_design.jpg" alt="Graphic Design Process" loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/user_security_solutions.png" alt="Security Solutions Process" loading="lazy">
+              </div>
+              <div class="carousel-slide">
+                <img src="images/services/user_ui_ux_design.png" alt="UI/UX Design Process" loading="lazy">
+              </div>
+            </div>
+            <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Previous slide">
+              <span>❮</span>
+            </button>
+            <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Next slide">
+              <span>❯</span>
+            </button>
+            <div class="carousel-dots" id="carouselDots">
+              <button class="dot active" aria-label="Slide 1"></button>
+              <button class="dot" aria-label="Slide 2"></button>
+              <button class="dot" aria-label="Slide 3"></button>
+              <button class="dot" aria-label="Slide 4"></button>
+              <button class="dot" aria-label="Slide 5"></button>
+              <button class="dot" aria-label="Slide 6"></button>
+              <button class="dot" aria-label="Slide 7"></button>
+              <button class="dot" aria-label="Slide 8"></button>
+              <button class="dot" aria-label="Slide 9"></button>
+              <button class="dot" aria-label="Slide 10"></button>
+              <button class="dot" aria-label="Slide 11"></button>
+              <button class="dot" aria-label="Slide 12"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES OVERVIEW ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">💼 What We Do</div>
+        <h2 class="section-title">Comprehensive Digital Solutions</h2>
+        <p class="section-subtitle">From concept to launch, we provide end-to-end digital solutions that drive results
+          and exceed expectations.</p>
+      </div>
+
+      <div class="services-grid stagger-children">
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/web_dev_diagram.jpg" alt="Responsive website development visual" loading="lazy">
+          </div>
+          <h3>Website Development</h3>
+          <p>Custom, responsive websites built with modern frameworks. Fast, SEO-optimized, and designed to convert
+            visitors into customers.</p>
+          <div class="service-tags">
+            <span class="tag">React</span>
+            <span class="tag tag-cyan">Next.js</span>
+            <span class="tag">Vue.js</span>
+          </div>
+        </div>
+
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/user_app_development.png" alt="App development visual" loading="lazy">
+          </div>
+          <h3>App Development</h3>
+          <p>Cross-platform mobile applications with native performance. Beautiful UIs and seamless user experiences on
+            iOS and Android.</p>
+          <div class="service-tags">
+            <span class="tag">Flutter</span>
+            <span class="tag tag-cyan">React Native</span>
+            <span class="tag tag-pink">Kotlin</span>
+          </div>
+        </div>
+
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/user_cloud_hosting.png" alt="Cloud hosting visual" loading="lazy">
+          </div>
+          <h3>Cloud Hosting</h3>
+          <p>Scalable cloud infrastructure with 99.9% uptime. Automated deployment, monitoring, and security for your
+            applications.</p>
+          <div class="service-tags">
+            <span class="tag">AWS</span>
+            <span class="tag tag-cyan">Docker</span>
+            <span class="tag tag-pink">CI/CD</span>
+          </div>
+        </div>
+
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/user_custom_software.png" alt="Custom software visual" loading="lazy">
+          </div>
+          <h3>Custom Software</h3>
+          <p>Tailored software solutions built to solve your unique business challenges. From ERP systems to automation
+            tools.</p>
+          <div class="service-tags">
+            <span class="tag">Node.js</span>
+            <span class="tag tag-cyan">Python</span>
+            <span class="tag tag-pink">PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/user_ui_ux_design.png" alt="UI and UX design visual" loading="lazy">
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>User-centered design that delights and engages. Wireframes, prototypes and polished interfaces that tell
+            your brand story.</p>
+          <div class="service-tags">
+            <span class="tag">Figma</span>
+            <span class="tag tag-cyan">Design Systems</span>
+          </div>
+        </div>
+
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/user_security_solutions.png" alt="Security solutions visual" loading="lazy">
+          </div>
+          <h3>Security Solutions</h3>
+          <p>Enterprise-grade security. HTTPS, authentication, data protection and compliance measures to keep your data
+            safe.</p>
+          <div class="service-tags">
+            <span class="tag">HTTPS</span>
+            <span class="tag tag-cyan">Auth</span>
+            <span class="tag tag-pink">Encryption</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ADDITIONAL SERVICES ============ -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">🧩 More Solutions</div>
+        <h2 class="section-title">Additional Business Services</h2>
+        <p class="section-subtitle">Beyond core development, we provide branding, growth, and operations support to help
+          businesses scale faster.</p>
+      </div>
+
+      <div class="services-grid stagger-children">
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/user_domain_registration.png" alt="Domain registration visual" loading="lazy">
+          </div>
+          <h3>Domain Registration</h3>
+          <p>Domain selection, secure registration, DNS configuration, and ownership support for a strong online
+            identity.</p>
+          <div class="service-tags">
+            <span class="tag">DNS</span>
+            <span class="tag tag-cyan">Brand Identity</span>
+          </div>
+          <a href="services.html#domain" class="btn btn-secondary" style="margin-top: var(--space-md);">View Details</a>
+        </div>
+
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/user_ecommerce.png" alt="E-commerce website development visual" loading="lazy">
+          </div>
+          <h3>E-commerce Development</h3>
+          <p>Online stores with catalog, cart, payment gateway, and order management built for conversion and growth.
+          </p>
+          <div class="service-tags">
+            <span class="tag">Payments</span>
+            <span class="tag tag-cyan">Catalog</span>
+          </div>
+          <a href="services.html#ecommerce" class="btn btn-secondary" style="margin-top: var(--space-md);">View
+            Details</a>
+        </div>
+
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/user_digital_marketing.png" alt="Digital and social media marketing visual"
+              loading="lazy">
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>Social media strategy, ad campaigns, content planning, and reporting to generate quality leads
+            consistently.</p>
+          <div class="service-tags">
+            <span class="tag">Meta Ads</span>
+            <span class="tag tag-cyan">Lead Growth</span>
+          </div>
+          <a href="services.html#digital-marketing" class="btn btn-secondary" style="margin-top: var(--space-md);">View
+            Details</a>
+        </div>
+
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/crm_diagram.jpg" alt="Website and CRM software visual" loading="lazy">
+          </div>
+          <h3>Website + CRM</h3>
+          <p>Integrated website and CRM setup for lead capture, pipeline tracking, and conversion automation.</p>
+          <div class="service-tags">
+            <span class="tag">Automation</span>
+            <span class="tag tag-cyan">CRM</span>
+          </div>
+          <a href="services.html#web-crm" class="btn btn-secondary" style="margin-top: var(--space-md);">View
+            Details</a>
+        </div>
+
+        <div class="glass-card service-card reveal visual-service-card">
+          <div class="service-card-visual">
+            <img src="images/services/user_graphics_design.jpg" alt="Graphics design visual" loading="lazy">
+          </div>
+          <h3>Graphics Design</h3>
+          <p>Professional creatives for branding, social media, campaigns, and digital products with visual consistency.
+          </p>
+          <div class="service-tags">
+            <span class="tag">Branding</span>
+            <span class="tag tag-cyan">Creatives</span>
+          </div>
+          <a href="services.html#graphics" class="btn btn-secondary" style="margin-top: var(--space-md);">View
+            Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECH STACK ============ -->
+  <section class="section" id="tech-stack" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">⚡ Technologies We Master</div>
+        <h2 class="section-title">Cutting-Edge Tech Stack</h2>
+        <p class="section-subtitle">We use the latest tools and frameworks to build robust, scalable applications.</p>
+      </div>
+
+      <div class="tech-grid stagger-children">
+        <div class="tech-item reveal" title="Modern UI library for building interactive interfaces">
+          <div class="tech-icon">⚛️</div>
+          <div class="tech-name">React</div>
+          <div class="tech-desc">Modern UI Library</div>
+        </div>
+        <div class="tech-item reveal" title="Full-stack React framework for production apps">
+          <div class="tech-icon">▲</div>
+          <div class="tech-name">Next.js</div>
+          <div class="tech-desc">React Framework</div>
+        </div>
+        <div class="tech-item reveal" title="Progressive framework for web applications">
+          <div class="tech-icon">💚</div>
+          <div class="tech-name">Vue.js</div>
+          <div class="tech-desc">Progressive Framework</div>
+        </div>
+        <div class="tech-item reveal" title="Type-safe JavaScript for scalable code">
+          <div class="tech-icon">🔷</div>
+          <div class="tech-name">TypeScript</div>
+          <div class="tech-desc">Type-Safe JS</div>
+        </div>
+        <div class="tech-item reveal" title="Server-side JavaScript runtime">
+          <div class="tech-icon">🟢</div>
+          <div class="tech-name">Node.js</div>
+          <div class="tech-desc">JS Runtime</div>
+        </div>
+        <div class="tech-item reveal" title="Version control & collaboration platform">
+          <div class="tech-icon">🐙</div>
+          <div class="tech-name">Git & GitHub</div>
+          <div class="tech-desc">Version Control</div>
+        </div>
+        <div class="tech-item reveal" title="Cloud infrastructure and services">
+          <div class="tech-icon">☁️</div>
+          <div class="tech-name">AWS</div>
+          <div class="tech-desc">Cloud Platform</div>
+        </div>
+        <div class="tech-item reveal" title="Containerization and deployment">
+          <div class="tech-icon">🐳</div>
+          <div class="tech-name">Docker</div>
+          <div class="tech-desc">Containerization</div>
+        </div>
+        <div class="tech-item reveal" title="Reliable relational database">
+          <div class="tech-icon">🐘</div>
+          <div class="tech-name">PostgreSQL</div>
+          <div class="tech-desc">Database</div>
+        </div>
+        <div class="tech-item reveal" title="Module bundler for modern JS">
+          <div class="tech-icon">📦</div>
+          <div class="tech-name">Webpack</div>
+          <div class="tech-desc">Module Bundler</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ADVANCED FEATURES ============ -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">✨ Advanced Features</div>
+        <h2 class="section-title">Professional Web Solutions</h2>
+        <p class="section-subtitle">Cutting-edge technology meets best practices for world-class applications.</p>
+      </div>
+
+      <div class="services-grid stagger-children">
+        <div class="glass-card service-card reveal">
+          <div class="service-icon" style="background: linear-gradient(135deg, #8b5cf6, #6366f1);">🏗️</div>
+          <h3>Modern Architecture</h3>
+          <p>Scalable, maintainable code built with industry best practices and modern frameworks.</p>
+          <div class="service-tags">
+            <span class="tag">React</span>
+            <span class="tag tag-cyan">TypeScript</span>
+            <span class="tag tag-pink">Node.js</span>
+          </div>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon" style="background: linear-gradient(135deg, #06b6d4, #0ea5e9);">⚡</div>
+          <h3>Performance Optimized</h3>
+          <p>Lightning-fast load times and optimal performance across all devices and browsers.</p>
+          <div class="service-tags">
+            <span class="tag">Lazy Loading</span>
+            <span class="tag tag-cyan">CDN</span>
+            <span class="tag tag-pink">Caching</span>
+          </div>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon" style="background: linear-gradient(135deg, #f472b6, #ec4899);">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Beautiful, consistent experience across desktop, tablet, and mobile devices.</p>
+          <div class="service-tags">
+            <span class="tag">Mobile-First</span>
+            <span class="tag tag-cyan">CSS Grid</span>
+            <span class="tag tag-pink">Flexbox</span>
+          </div>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon" style="background: linear-gradient(135deg, #34d399, #10b981);">🔒</div>
+          <h3>Security First</h3>
+          <p>Enterprise-grade security measures to protect your application and user data.</p>
+          <div class="service-tags">
+            <span class="tag">HTTPS</span>
+            <span class="tag tag-cyan">Authentication</span>
+            <span class="tag tag-pink">Data Protection</span>
+          </div>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon" style="background: linear-gradient(135deg, #fbbf24, #f59e0b);">☁️</div>
+          <h3>Cloud Ready</h3>
+          <p>Scalable cloud infrastructure with automatic deployment and monitoring.</p>
+          <div class="service-tags">
+            <span class="tag">AWS</span>
+            <span class="tag tag-cyan">Docker</span>
+            <span class="tag tag-pink">CI/CD</span>
+          </div>
+        </div>
+        <div class="glass-card service-card reveal">
+          <div class="service-icon" style="background: linear-gradient(135deg, #a78bfa, #7c3aed);">📝</div>
+          <h3>Maintainable Code</h3>
+          <p>Clean, well-documented code that's easy to maintain and extend over time.</p>
+          <div class="service-tags">
+            <span class="tag">Testing</span>
+            <span class="tag tag-cyan">Documentation</span>
+            <span class="tag tag-pink">Code Reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEVELOPMENT PROCESS ============ -->
+  <section class="section" id="process" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">🔄 Our Process</div>
+        <h2 class="section-title">Our Development Process</h2>
+        <p class="section-subtitle">A proven methodology that delivers results on time and on budget.</p>
+      </div>
+
+      <div class="process-grid reveal">
+        <div class="process-step">
+          <div class="process-number">01</div>
+          <h3>Discovery & Planning</h3>
+          <p>We analyze your requirements and create a comprehensive project roadmap.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-number">02</div>
+          <h3>Design & Prototype</h3>
+          <p>Creating wireframes, mockups, and interactive prototypes for validation.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-number">03</div>
+          <h3>Development & Testing</h3>
+          <p>Building your application with rigorous testing and quality assurance.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-number">04</div>
+          <h3>Launch & Support</h3>
+          <p>Smooth deployment with ongoing maintenance and support services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS BANNER ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="stats-banner reveal-scale">
+        <div class="stats-grid">
+          <div>
+            <div class="count" data-count="80" data-suffix="+">0+</div>
+            <div class="label">Student Developers</div>
+          </div>
+          <div>
+            <div class="count" data-count="30" data-suffix="+">0+</div>
+            <div class="label">Completed Projects</div>
+          </div>
+          <div>
+            <div class="count" data-count="10" data-suffix="+">0+</div>
+            <div class="label">Technologies Used</div>
+          </div>
+          <div>
+            <div class="count" data-count="100" data-suffix="%">0%</div>
+            <div class="label">Code Quality</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section" id="testimonials" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">💬 Testimonials</div>
+        <h2 class="section-title">What People Say</h2>
+        <p class="section-subtitle">Hear from those who've experienced our work firsthand.</p>
+      </div>
+
+      <div class="testimonials-track">
+        <div class="glass-card testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The incubation centre team delivered a fantastic 25+ faculty websites for our Institute.
+            Their attention to detail and modern design approach was impressive. Our training and working on live client projects as per industry demand."</p>
+          <div class="testimonial-author">
+            <div>
+              <div class="testimonial-name"><a href="https://dralpanaadsul.dypcoeifaculty.in/" target="_blank">Dr. Alpana Adsul</a></div>
+              <div class="testimonial-company">Comp. Dept. - DYPCOEI</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Outstanding work on our Union Bank Retirees and Pensioners Association Website and Dynamic application. The students showed remarkable
+            professionalism and technical expertise throughout the project."</p>
+          <div class="testimonial-author">
+            <div>
+              <div class="testimonial-name">Mr. Thomas Sir</div>
+              <div class="testimonial-company"><a href="https://ubparams.org" target="_blank">ubparams.org</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Being part of this incubation centre has accelerated my learning 10x. The
+            mentoring and real-world projects are invaluable for career growth. Now industry level end-to-end project development we understand and working accordingly."</p>
+          <div class="testimonial-author">
+            <div>
+              <div class="testimonial-name">Academic Developers</div>
+              <div class="testimonial-company">DYPCOEI - Incubation Centre</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The cloud hosting solution they set up for us has been running flawlessly.
+            Professional setup with excellent documentation and support."</p>
+          <div class="testimonial-author">
+            <div>
+              <div class="testimonial-name">Client</div>
+              <div class="testimonial-company">Startup Company</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA SECTION ============ -->
+  <section class="section" id="cta">
+    <div class="container" style="text-align:center;">
+      <div class="reveal">
+        <div class="section-label">🚀 Ready to Start?</div>
+        <h2 class="section-title">Let's Create Something Amazing</h2>
+        <p class="section-subtitle" style="margin-bottom: var(--space-2xl);">Ready to start your next project? Let's
+          discuss how we can turn your vision into reality.</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a href="contact.html" class="btn btn-primary btn-lg">Start a Project →</a>
+          <a href="services.html" class="btn btn-secondary btn-lg">View Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="gradient-text" style="font-size: 1.25rem; font-weight: 800;">DYPCOEI Incubation Centre <br>Varale, Talegaon, Pune - 410 507</h3>
+          <p>Student-run software company at DYPCOEI offering full-stack development, apps, cloud hosting and more with
+            unparalleled value.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="https://www.facebook.com/share/1LNAyJo9cu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">⌨</a>
+            <a href="https://www.instagram.com/dypcoei_incubation_centre?utm_source=qr&amp;igsh=MXRpeHQzN3YwMXI3Zw=="
+              target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+            <a href="https://x.com/dypcoei_ic" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#web-dev">Web Development</a></li>
+            <li><a href="services.html#app-dev">App Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html#cloud">Cloud Hosting</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Portfolio</h4>
+          <ul>
+            <li><a href="Our-Clients.html">Our Clients</a></li>
+
+            <li><a href="#testimonials">Client Reviews</a></li>
+            <li><a href="contact.html">Start Project</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 DYPCOEI Incubation Centre. All rights reserved. | Crafted with ❤️ by Academic Developers</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/919096622683" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp"
+    title="Chat on WhatsApp">
+    💬
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

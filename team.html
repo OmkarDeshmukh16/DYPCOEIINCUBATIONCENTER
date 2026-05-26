@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Team | DYPCOEI Incubation Centre</title>
+  <meta name="description"
+    content="Meet our talented team of 80+ Academic Developers, led by industry experts building real-world software solutions.">
+  <meta name="theme-color" content="#0a0a1a">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.jfif">
+  <script language="JavaScript">
+    document.onkeypress = function (event) {
+      event = (event || window.event);
+      if (event.keyCode == 123) {
+        return false;
+      }
+    }
+    document.onmousedown = function (event) {
+      event = (event || window.event);
+      if (event.keyCode == 123) {
+        return false;
+      }
+    }
+    document.onkeydown = function (event) {
+      event = (event || window.event);
+      if (event.keyCode == 123) {
+        return false;
+      }
+    }
+    var isNS = (navigator.appName == "Netscape") ? 1 : 0;
+
+    if (navigator.appName == "Netscape") document.captureEvents(Event.MOUSEDOWN || Event.MOUSEUP);
+
+    function mischandler() {
+      return false;
+    }
+
+    function mousehandler(e) {
+      var myevent = (isNS) ? e : event;
+      var eventbutton = (isNS) ? myevent.which : myevent.button;
+      if ((eventbutton == 2) || (eventbutton == 3)) return false;
+    }
+    document.oncontextmenu = mischandler;
+    document.onmousedown = mousehandler;
+  </script>
+</head>
+
+<body>
+  <div class="loader">
+    <div class="loader-spinner"></div>
+  </div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="top-header">
+    <div class="container">
+      <a href="#"><img src="images/college-logo.png" alt="DYPCOEI Logo" class="header-logo"></a>
+      <div class="header-center">
+        <h1 class="header-title">Dr. D.Y. Patil College of Engineering &amp; Innovation</h1>
+        <p class="header-tagline">DYPCOEI INCUBATION CENTRE, Talegaon, Pune - 410 507</p>
+      </div>
+      <a href="#"><img src="images/incubation-logo.png" alt="Incubation Centre Logo" class="header-logo"></a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link has-dropdown">About Us <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="about.html#our-story" class="dropdown-link"><span class="icon">📖</span> Our Story</a>
+            <a href="about.html#inspiration" class="dropdown-link"><span class="icon">⭐</span> Our Inspiration</a>
+            <a href="about.html#principal" class="dropdown-link"><span class="icon">🎓</span> Principal</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="services.html" class="nav-link has-dropdown">Services <span class="arrow">▼</span></a>
+          <div class="dropdown-menu">
+            <a href="services.html#web-dev" class="dropdown-link"><span class="icon">🌐</span> Web Development</a>
+            <a href="services.html#app-dev" class="dropdown-link"><span class="icon">📱</span> App Development</a>
+            <a href="services.html#cloud" class="dropdown-link"><span class="icon">☁️</span> Cloud Hosting</a>
+            <a href="services.html#custom" class="dropdown-link"><span class="icon">⚙️</span> Custom Software</a>
+            <a href="services.html#domain" class="dropdown-link"><span class="icon">🌍</span> Domain Registration</a>
+            <a href="services.html#ecommerce" class="dropdown-link"><span class="icon">🛒</span> E-commerce
+              Development</a>
+            <a href="services.html#digital-marketing" class="dropdown-link"><span class="icon">📣</span> Digital
+              Marketing</a>
+            <a href="services.html#web-crm" class="dropdown-link"><span class="icon">🧩</span> Website + CRM</a>
+            <a href="services.html#graphics" class="dropdown-link"><span class="icon">🎨</span> Graphics Design</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="Our-Clients.html" class="nav-link">Our Clients</a>
+        </li>
+        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+        <li class="nav-item"><a href="team.html" class="nav-link active">Our Team</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>Our Team</h1>
+    <p>Meet the Visionaries Behind Our Innovation</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>/</span> <span>Our Team</span>
+    </div>
+  </section>
+
+  <!-- Team Intro -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">👥 Meet the Team</div>
+        <h2 class="section-title">Passionate Creators & Innovators</h2>
+        <p class="section-subtitle">Strategic thinkers and technical innovators working together to push the boundaries
+          of digital design.</p>
+      </div>
+
+      <!-- Leadership Team -->
+      <div class="team-leadership stagger-children">
+        <!-- CEO / Mentor -->
+        <div class="glass-card team-card reveal"
+          style="grid-column: 1 / -1; max-width: 500px; margin: 0 auto var(--space-3xl);">
+          <div class="team-avatar" style="width: 140px; height: 140px; border-color: var(--primary);">
+            <img src="images/team/swami-panjala.jfif" alt="Mr. Swami Panjala"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3 style="font-size: var(--font-size-2xl);">Mr. Swami Panjala</h3>
+          <p class="team-role" style="font-size: var(--font-size-base);">Founder and CEO @ Elite Softwares and <br> Incharge of DYPCOEI - Incubation
+            Center</p>
+          <p class="team-desc">Software service specialist leading technical innovation and web development strategy.
+            Mentoring 80+ academic developers.</p>
+          <div class="team-links">
+            <a href="https://www.linkedin.com/in/swami-panjala-5aa27665/" target="_blank" class="team-link"
+              title="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <!-- Lead Developers -->
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/siddharth.jpg" alt="Siddharth Bellundagi"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Siddharth Bellundagi</h3>
+          <p class="team-role">Lead Developer</p>
+
+          <div class="team-links">
+            <a href="https://siddharthbellundagi.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sharvil.jpg" alt="Sharvil Waghmare"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sharvil Waghmare</h3>
+          <p class="team-role">App Developer</p>
+          <div class="team-links">
+            <a href="https://sharvil.vercel.app/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sarthak.jpg" alt="Sarthak Zende"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sarthak Zende</h3>
+          <p class="team-role">Web Developer</p>
+
+          <div class="team-links">
+            <a href="https://sarthaksachidanandzende8055.netlify.app/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sushil.jpeg" alt="Sushil Tarange"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sushil Tarange</h3>
+          <p class="team-role">Software Developer</p>
+          <div class="team-links">
+            <a href="https://sushiltarange.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <!-- Student Developers -->
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/aarti.jpeg" alt="Arati Gate"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Arati Gate</h3>
+          <p class="team-role">Java Developer</p>
+          <div class="team-links">
+            <a href="https://aratigate.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/adarsh.jpeg" alt="Adarsh Kamble"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Adarsh Kamble</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://adarshkamble.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/aditya.jpeg" alt="Aditya Jadhav"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Aditya Jadhav</h3>
+          <p class="team-role">Back-end Developer</p>
+          <div class="team-links">
+            <a href="http://adityajadhav.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/akanksha.jpeg" alt="Akanksha Mirge"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Akanksha Mirge</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="http://akankshamirge.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/amruta.jpeg" alt="Amruta Kale"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Amruta Kale</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://6a07f2524935437dcaafb0f1--gilded-mandazi-2af7e8.netlify.app/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/anisha.jpeg" alt="Anisha Priya"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Anisha Priya</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://portfolio-anisha-priya.onrender.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/anushka mandwade.jpeg" alt="Anushka Mandwade"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Anushka Mandwade</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/anushka vedpathak.jpeg" alt="Anushka Vedpathak"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Anushka Vedpathak</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://anushkavedpathak.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/arya.jpeg" alt="Arya Mandke"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Arya Mandke</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://aryammportfolio.netlify.app/" target="_blank" class="team-link" title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/atharv.jpeg" alt="Atharva Pande"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Atharva Pande</h3>
+          <p class="team-role">UI/UX Designer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/bhumi.jpg.jpeg" alt="Bhumi Jadhav"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Bhumi Jadhav</h3>
+          <p class="team-role">UI Designer</p>
+          <div class="team-links">
+            <a href="https://bhumijadhav.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/dhanashri.jpeg" alt="Dhanashri Kangane"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Dhanashri Kangane</h3>
+          <p class="team-role">Android Developer</p>
+          <div class="team-links">
+            <a href="https://dhanashrikangane.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/dhanshri sanap.jpeg" alt="Dhanshri Sanap"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Dhanshri Sanap</h3>
+          <p class="team-role">Java Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/hemant.jpeg" alt="Hemant Patil"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Hemant Patil</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://hemantpatil.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/janhavi birajdar.jpeg" alt="Janhavi Birajdar"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Janhavi Birajdar</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://janhavibirajdar.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/janhavi.jpeg" alt="Janhavi Tate"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Janhavi Tate</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://janhavitate.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/ketan.jpeg" alt="Ketan Patil"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Ketan Patil</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link" title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/Kalyani Darekar.jpeg" alt="Kalyani Darekar"
+              style="width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:50%;">
+          </div>
+          <h3>Kalyani Darekar</h3>
+          <p class="team-role">Full Stack Developer</p>
+          <div class="team-links">
+            <a href="https://darekarkalyani.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/krushna.jpeg" alt="Krushna Kadam"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Krushna Kadam</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://krushnakadam.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/mayuresh.jpeg" alt="Mayuresh Thorve"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Mayuresh Thorve</h3>
+          <p class="team-role">Back-end Developer</p>
+          <div class="team-links">
+            <a href="https://mayureshthorve-portfolio.onrender.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/nilam.jpeg" alt="Nilam Bhapkar"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Nilam Bhapkar</h3>
+          <p class="team-role">Full-stack Developer</p>
+          <div class="team-links">
+            <a href="https://portfolio-tw89.onrender.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/omkar.jpeg" alt="Omkar Deshmukh"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Omkar Deshmukh</h3>
+          <p class="team-role">API Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/pallavi.jpeg" alt="Pallavi Gaikwad"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Pallavi Gaikwad</h3>
+          <p class="team-role">Android Developer</p>
+          <div class="team-links">
+            <a href="http://pallavigaikwad.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/pratik.jpeg" alt="Pratik Tekale"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Pratik Tekale</h3>
+          <p class="team-role">Back-end Developer</p>
+          <div class="team-links">
+            <a href="https://pratiklaxmantekale.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/pratiksha.jpeg" alt="Pratiksha Mulik"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Pratiksha Mulik</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://pratikshamulik.dypcoeiincubationcentre.com/PratikshaMulik/" target="_blank"
+              class="team-link" title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/puja.jpeg" alt="Puja Davghat"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Puja Davghat</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://pujad.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/rushikesh.jpeg" alt="Rushikesh Lokare"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Rushikesh Lokare</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://rushikeshlokare.netlify.app/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sahil.jpeg" alt="Sahil Patil"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sahil Patil</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://sahilpatil.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sakshi bhanushali.jpeg" alt="Sakshi Bhanushali"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sakshi Bhanushali</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://sakshibhanushali.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sakshi gaikwad.jpeg" alt="Sakshi Gaikwad"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sakshi Gaikwad</h3>
+          <p class="team-role">Back-end Developer</p>
+          <div class="team-links">
+            <a href="https://sakshigaikwad.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/samikshapawar.png" alt="Samiksha Ranjith Pawar"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Samiksha Ranjith Pawar</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://samikshapawar.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/samiksha.jpeg" alt="Samiksha Ravankole"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Samiksha Ravankole</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://samiksharavankole.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sania.jpeg" alt="Sania Dhamame"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sania Dhamame</h3>
+          <p class="team-role">Full-stack Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sanskar.jpeg" alt="Sanskar Dumbre"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sanskar Dumbre</h3>
+          <p class="team-role">Full-stack Developer</p>
+          <div class="team-links">
+            <a href="https://dumbresanskar.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sanskruti.jpeg" alt="Sanskruti Kalokhe"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sanskruti Kalokhe</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sayali.jpeg" alt="Sayali Lakhe"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sayali Lakhe</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://sayalislakhe.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sejal.jpeg" alt="Sejal Chaudhari"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sejal Chaudhari</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://sejalchaudhari.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sharayu.jpg.jpeg" alt="Sharyu Jadhav"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sharyu Jadhav</h3>
+          <p class="team-role">Java Developer</p>
+          <div class="team-links">
+            <a href="https://sharyujadhav.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/shivhar.jpeg" alt="Shivhar Mitkari"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Shivhar Mitkari</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://shivharmitkari.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/shraddha biradar.jpeg" alt="Shradha Biradar"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Shradha Biradar</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://shradhabiradar.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/shreyash.jpeg" alt="Shreyash Nikam"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Shreyash Nikam</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://myportfolio-website-v5c4.onrender.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/shruti.jpeg" alt="Shruti Pendhare"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Shruti Pendhare</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://shrutipendhare.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/shrutika gunjal.jpeg" alt="Shrutika Gunjal"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Shrutika Gunjal</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/shrutika.jpeg" alt="Shrutika Mahandule"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Shrutika Mahandule</h3>
+          <p class="team-role">Full-stack Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link" title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/shubhangi.jpeg" alt="Shubhangi Chavan"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Shubhangi Chavan</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://shubhangi.chavan.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/shubhanjali.jpg" alt="Shubhanjali Arun Pandit"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Shubhanjali Arun Pandit</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="https://shubhanjalipandit.dypcoeiincubationcentre.com" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/siya.jpeg" alt="Siya Tambe"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Siya Tambe</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://siya-portfolio.onrender.com/" target="_blank" class="team-link" title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/srushti.jpeg" alt="Srushti Parte"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Srushti Parte</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://srushtiparte.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/sudarshan.jpeg" alt="Sudarshan Gosavi"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Sudarshan Gosavi</h3>
+          <p class="team-role">Web Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/supriya.jpeg" alt="Supriya Kedari"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Supriya Kedari</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="#" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/trisha.jpeg" alt="Trisha Rajbhoj"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Trisha Rajbhoj</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://trisharajbhoj.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+        <div class="glass-card team-card reveal">
+          <div class="team-avatar">
+            <img src="images/team/yashshree.png" alt="Kamble Yashshree"
+              style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <h3>Kamble Yashshree</h3>
+          <p class="team-role">Front-end Developer</p>
+          <div class="team-links">
+            <a href="https://yashshreekamble.dypcoeiincubationcentre.com/" target="_blank" class="team-link"
+              title="Portfolio">🌐</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-3xl);" class="reveal">
+        <p style="color: var(--text-secondary); margin-bottom: var(--space-lg);">Want to join our team of developers?
+        </p>
+        <a href="contact.html" class="btn btn-primary">Join Us →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3 class="gradient-text" style="font-size: 1.25rem; font-weight: 800;">DYPCOEI Incubation Centre <br>Varale, Talegaon, Pune - 410 507 </h3>
+          <p>Student-run software company at DYPCOEI offering full-stack development, apps, cloud hosting and more with
+            unparalleled value.</p>
+          <div class="footer-social"><a href="#">in</a><a href="https://www.facebook.com/share/1CTGafyeJf/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">⌨</a><a
+              href="https://www.instagram.com/dypcoei_incubation_centre?utm_source=qr&amp;igsh=MXRpeHQzN3YwMXI3Zw=="
+              target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a><a href="https://x.com/dypcoei_ic" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a></div>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#web-dev">Web Development</a></li>
+            <li><a href="services.html#app-dev">App Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html#cloud">Cloud Hosting</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Portfolio</h4>
+          <ul>
+            <li><a href="Our-Clients.html">Our Clients</a></li>
+            <li><a href="index.html#testimonials">Client Reviews</a></li>
+            <li><a href="contact.html">Start Project</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DYPCOEI Incubation Centre. All rights reserved. | Crafted with ❤️ by Academic Developers</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919096622683" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">💬</a>
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
